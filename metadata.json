@@ -1,0 +1,8 @@
+{
+  "name": "ScienceViz",
+  "description": "An interactive educational platform that uses AI to teach complex scientific concepts through real-time simulations and adaptive tutoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
